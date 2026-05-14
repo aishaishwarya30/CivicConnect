@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="CivicConnect — real-time public complaint and civic issue tracking for your community."
+    />
+    <title>CivicConnect — Civic Issue Tracking</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/pages.css" />
+  </head>
+  <body class="pages-body" data-page="home" data-base="root">
+    <div id="site-nav-mount"></div>
+
+    <main class="site-main" id="main-content">
+      <section class="hero-block" style="margin-bottom: 2rem">
+        <p class="eyebrow" style="margin: 0 0 0.5rem; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent)">
+          Civic issue tracking
+        </p>
+        <h1 style="margin: 0 0 0.75rem; font-size: clamp(1.85rem, 5vw, 2.6rem); letter-spacing: -0.03em; line-height: 1.12">
+          Report problems. Track fixes. <span style="color: var(--muted)">Hold civic systems accountable.</span>
+        </h1>
+        <p style="margin: 0 0 1.5rem; max-width: 52ch; color: var(--muted); font-size: 1.05rem; line-height: 1.55">
+          CivicConnect links citizens with departments through a clear workflow—from first report to resolution—with dashboards for residents and administrators.
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem">
+          <a class="btn btn--primary" href="pages/signup.html">Get started</a>
+          <a class="btn btn--ghost" href="pages/login.html">Sign in</a>
+          <a class="btn btn--ghost" href="pages/raise-complaint.html">Raise a complaint</a>
+        </div>
+      </section>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 2rem">
+        <article class="card" style="margin: 0">
+          <h2 style="margin: 0 0 0.5rem; font-size: 1.1rem">For residents</h2>
+          <p style="margin: 0; color: var(--muted); font-size: 0.95rem; line-height: 1.5">
+            Submit issues with categories and optional map coordinates. Follow status on your personal dashboard.
+          </p>
+          <p style="margin: 1rem 0 0"><a href="pages/dashboard-user.html" style="color: var(--accent); font-weight: 600; text-decoration: none">User dashboard →</a></p>
+        </article>
+        <article class="card" style="margin: 0">
+          <h2 style="margin: 0 0 0.5rem; font-size: 1.1rem">For administrators</h2>
+          <p style="margin: 0; color: var(--muted); font-size: 0.95rem; line-height: 1.5">
+            Triage queues, filter by status, and coordinate assignments—aligned with your Spring Boot API when wired up.
+          </p>
+          <p style="margin: 1rem 0 0"><a href="pages/dashboard-admin.html" style="color: var(--accent); font-weight: 600; text-decoration: none">Admin dashboard →</a></p>
+        </article>
+        <article class="card" style="margin: 0">
+          <h2 style="margin: 0 0 0.5rem; font-size: 1.1rem">Developer quick link</h2>
+          <p style="margin: 0; color: var(--muted); font-size: 0.95rem; line-height: 1.5">
+            Ping the Spring Boot health endpoint while you integrate REST APIs from the frontend.
+          </p>
+          <p style="margin: 1rem 0 0">
+            <button id="pingBtn" type="button" class="btn btn--ghost" style="padding: 0.5rem 0.85rem; font-size: 0.88rem">Ping API</button>
+          </p>
+          <pre id="pingOut" class="output" style="margin-top: 0.75rem; font-size: 0.78rem; max-height: 120px" aria-live="polite"></pre>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">© CivicConnect — Civic issue tracking for everyone.</footer>
+
+    <script src="./js/layout.js" defer></script>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

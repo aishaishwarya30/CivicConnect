@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Your CivicConnect dashboard — track your complaints." />
+    <title>My dashboard — CivicConnect</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+  </head>
+  <body class="pages-body" data-page="dashboard-user">
+    <div id="site-nav-mount"></div>
+
+    <main class="site-main" id="main-content">
+      <header class="page-header">
+        <h1>My dashboard</h1>
+        <p>Overview of complaints you raised and their latest status.</p>
+      </header>
+
+      <div class="dashboard-grid dashboard-grid--user">
+        <aside class="dashboard-sidebar" aria-label="Account">
+          <div class="dashboard-sidebar__user">
+            <div class="avatar" id="user-avatar" aria-hidden="true">—</div>
+            <div class="dashboard-sidebar__meta">
+              <strong id="user-display-name">Guest user</strong>
+              <span id="user-display-email">Sign in to personalize</span>
+            </div>
+          </div>
+          <ul class="sidebar-nav">
+            <li><a class="is-active" href="dashboard-user.html"><span class="icon">◎</span> Overview</a></li>
+            <li><a href="raise-complaint.html"><span class="icon">＋</span> New complaint</a></li>
+            <li><a href="login.html"><span class="icon">→</span> Sign in</a></li>
+          </ul>
+        </aside>
+
+        <div class="dashboard-content">
+          <div class="stat-cards">
+            <div class="stat-card">
+              <div class="stat-card__label">Open</div>
+              <div class="stat-card__value" id="stat-open">2</div>
+              <div class="stat-card__hint">Awaiting action</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-card__label">In progress</div>
+              <div class="stat-card__value" id="stat-progress">1</div>
+              <div class="stat-card__hint">Assigned teams</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-card__label">Resolved</div>
+              <div class="stat-card__value" id="stat-resolved">4</div>
+              <div class="stat-card__hint">Last 90 days</div>
+            </div>
+          </div>
+
+          <section class="panel">
+            <div class="panel__head">
+              <h2>Your complaints</h2>
+              <a class="btn btn--primary" href="raise-complaint.html">Raise new</a>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Title</th>
+                    <th>Category</th>
+                    <th>Status</th>
+                    <th>Updated</th>
+                  </tr>
+                </thead>
+                <tbody id="user-complaints-body">
+                  <!-- populated by dashboard-user.js -->
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel__head">
+              <h2>Quick filters</h2>
+            </div>
+            <div class="chip-row">
+              <span class="chip">Roads</span>
+              <span class="chip">Sanitation</span>
+              <span class="chip">Water</span>
+              <span class="chip">Lighting</span>
+            </div>
+            <p class="field-hint" style="margin-top: 1rem; margin-bottom: 0">
+              Filters are illustrative; wire them to your API when ready.
+            </p>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">© CivicConnect — Civic issue tracking for everyone.</footer>
+
+    <script src="../js/layout.js" defer></script>
+    <script type="module" src="../js/dashboard-user.js"></script>
+  </body>
+</html>

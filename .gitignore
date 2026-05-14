@@ -1,0 +1,37 @@
+# OS / tooling
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IntelliJ / JetBrains
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Node (if you later add tooling)
+node_modules/
+dist/
+
+# Java / Maven / Gradle
+target/
+*.class
+.classpath
+.project
+.settings/
+.gradle/
+build/
+
+# Spring Boot
+*.jar
+*.war
+*.ear
+
+# Env files
+.env
+.env.*
+

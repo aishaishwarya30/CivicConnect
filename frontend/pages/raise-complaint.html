@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Submit a civic complaint or issue to CivicConnect." />
+    <title>Raise a complaint — CivicConnect</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+  </head>
+  <body class="pages-body" data-page="raise">
+    <div id="site-nav-mount"></div>
+
+    <main class="site-main form-page" id="main-content">
+      <header class="page-header">
+        <h1>Raise a complaint</h1>
+        <p>Describe the issue clearly. Add a category and location so responders can prioritize.</p>
+      </header>
+
+      <section class="card form-card">
+        <form class="form-stack" id="complaint-form" action="#" method="post" novalidate>
+          <div class="field">
+            <label for="title">Short title</label>
+            <input id="title" name="title" type="text" maxlength="200" placeholder="e.g., Broken streetlight on Main Road" required />
+          </div>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="category">Category</label>
+              <select id="category" name="category">
+                <option value="">Select…</option>
+                <option value="roads">Roads &amp; pavements</option>
+                <option value="sanitation">Sanitation &amp; waste</option>
+                <option value="water">Water supply</option>
+                <option value="lighting">Street lighting</option>
+                <option value="safety">Public safety</option>
+                <option value="noise">Noise &amp; pollution</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="priority">Priority</label>
+              <select id="priority" name="priority" required>
+                <option value="low">Low</option>
+                <option value="medium" selected>Medium</option>
+                <option value="high">High</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="description">Detailed description</label>
+            <textarea id="description" name="description" placeholder="What happened? When did you notice it? Any reference landmarks?" required></textarea>
+          </div>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="latitude">Latitude (optional)</label>
+              <input id="latitude" name="latitude" type="text" inputmode="decimal" placeholder="12.97…" />
+            </div>
+            <div class="field">
+              <label for="longitude">Longitude (optional)</label>
+              <input id="longitude" name="longitude" type="text" inputmode="decimal" placeholder="77.59…" />
+            </div>
+          </div>
+          <p class="field-hint" style="margin-top: -0.5rem">
+            Tip: use maps to copy coordinates, or leave blank if unknown.
+          </p>
+
+          <div class="btn-group">
+            <button type="submit" class="btn btn--primary">Submit complaint</button>
+            <button type="reset" class="btn btn--ghost">Clear form</button>
+          </div>
+        </form>
+        <div id="complaint-feedback" class="empty-state" hidden></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">© CivicConnect — Civic issue tracking for everyone.</footer>
+
+    <script src="../js/layout.js" defer></script>
+    <script type="module" src="../js/pages-complaint.js"></script>
+  </body>
+</html>
